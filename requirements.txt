@@ -1,0 +1,18 @@
+# Python 3.11 recommended; original training environment was not captured.
+# Compatible dependency ranges, not an exact reproducibility lockfile.
+pandas>=2.2,<3
+numpy>=1.26,<3
+scipy>=1.12,<2
+scikit-learn>=1.5,<2
+xgboost>=2.1,<4
+catboost>=1.2,<2
+statsmodels>=0.14,<1
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+nba_api>=1.6,<2
+requests>=2.31,<3
+certifi
+ftfy>=6,<7
+lxml>=5,<7
+jupyterlab>=4,<5
+ipykernel>=6,<8
